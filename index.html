@@ -6,12 +6,14 @@
   <meta name="description" content="祝福的个人主页。关注异构计算、分布式测试，参与 Torch-NPU 与 HyperParallel 开源项目。">
   <meta name="theme-color" content="#f7f6f1">
   <title>祝福 · 个人主页</title>
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./app.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=2">
 </head>
 <body>
-  <header class="site-header wrap" id="top">
-    <a class="brand" href="#top">祝福</a>
+  <header class="site-header wrap">
+    <div>
+      <h1>祝福</h1>
+      <p class="focus">AI 基础设施 · 异构计算与分布式测试</p>
+    </div>
     <nav aria-label="页面导航">
       <a href="#projects">开源项目</a>
       <a href="#background">经历</a>
@@ -20,29 +22,6 @@
   </header>
 
   <main class="wrap">
-    <section class="hero" aria-labelledby="name">
-      <div class="intro">
-        <p class="overline">AI INFRA / OPEN SOURCE</p>
-        <h1 id="name">祝福<span aria-hidden="true">.</span></h1>
-        <p class="focus">异构计算与分布式测试</p>
-        <p class="affiliation">中国海洋大学 · 勘查技术与工程本科</p>
-        <a class="hero-link" href="#projects">查看项目 <span aria-hidden="true">↓</span></a>
-      </div>
-
-      <figure class="topology" aria-labelledby="topology-title" hidden>
-        <figcaption class="topology-heading">
-          <span id="topology-title">HyperParallel 测试示意</span>
-          <div class="card-count" role="group" aria-label="选择示意图卡数">
-            <button type="button" data-cards="2" aria-pressed="true">2 卡</button>
-            <button type="button" data-cards="4" aria-pressed="false">4 卡</button>
-            <button type="button" data-cards="8" aria-pressed="false">8 卡</button>
-          </div>
-        </figcaption>
-        <canvas class="board" aria-hidden="true"></canvas>
-        <p class="topology-note" role="status">2 卡昇腾环境完成 32 项测试</p>
-      </figure>
-    </section>
-
     <section class="section projects" aria-labelledby="projects">
       <h2 id="projects">开源项目</h2>
       <div class="project-grid">
