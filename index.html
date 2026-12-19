@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="祝福的个人简历，包含 Torch-NPU 与 HyperParallel 开源项目、教育背景及竞赛经历。">
+  <meta name="theme-color" content="#f6f5f0">
+  <title>祝福 · 个人简历</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+      color: #252922;
+      background: #f6f5f0;
+      --accent: #34583f;
+      --muted: #596055;
+      --line: #d8dbd0;
+      --display: "Songti SC", "Noto Serif CJK SC", "Noto Serif SC", "STSong", SimSun, serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    h1, h2, h3, p, ul, dl, dd { margin: 0; }
+
+    .resume {
+      width: min(100% - 4rem, 66rem);
+      margin-inline: auto;
+      padding-block: clamp(2.5rem, 7vw, 5.5rem) 2.75rem;
+    }
+
+    .masthead {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1rem 2.5rem;
+      padding-block-end: 1.65rem;
+      border-bottom: 2px solid var(--accent);
+    }
+
+    h1 {
+      font-family: var(--display);
+      font-size: clamp(3.6rem, 7vw, 5.75rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: .04em;
+    }
+
+    .focus {
+      padding-block-end: .25rem;
+      color: var(--accent);
+      font-size: .875rem;
+      line-height: 1.65;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 19rem);
+      gap: 2.5rem;
+      padding-block: 1.75rem 2rem;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .primary, .sidebar {
+      display: grid;
+      align-content: start;
+      gap: 1.7rem;
+    }
+
+    .sidebar {
+      border-inline-start: 1px solid var(--line);
+      padding-inline-start: 1.9rem;
+    }
+
+    h2 {
+      color: var(--accent);
+      margin-block-end: .85rem;
+      font-size: .875rem;
+      line-height: 1.5;
+      letter-spacing: .12em;
+    }
+
+    h3 {
+      font-size: 1.04rem;
+      line-height: 1.55;
+      overflow-wrap: anywhere;
+    }
+
+    .entry-heading {
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: .2rem .8rem;
+    }
+
+    .detail, .date {
+      color: var(--muted);
+      font-size: .84rem;
+      line-height: 1.65;
+    }
+
+    .detail { margin-block-start: .3rem; }
+    .date { font-variant-numeric: tabular-nums; }
+    .entry + .entry {
+      margin-block-start: 1.1rem;
+      padding-block-start: 1rem;
+      border-block-start: 1px solid var(--line);
+    }
+
+    .entry p, .sidebar p, .skills {
+      font-size: .9rem;
+      line-height: 1.75;
+    }
+
+    .entry p { margin-block: .34rem .42rem; }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: .24em;
+    }
+
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .project-link { display: inline-block; padding-block: .2rem; font-size: .84rem; }
+    .project-link span { display: inline-block; }
+
+    .awards {
+      display: grid;
+      gap: .55rem;
+      list-style: none;
+      padding: 0;
+    }
+
+    .awards li {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: baseline;
+      gap: .5rem;
+      font-size: .875rem;
+      line-height: 1.55;
+    }
+
+    .awards strong {
+      color: var(--accent);
+      font-size: .8rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .skills div + div { margin-block-start: .48rem; }
+    .skills dt { font-weight: 650; }
+    .skills dd { color: var(--muted); }
+
+    @media (max-width: 47rem) {
+      .resume { width: calc(100% - 2.5rem); max-width: 35rem; }
+      .layout { grid-template-columns: 1fr; gap: 1.7rem; }
+      .sidebar { border-inline-start: 0; padding-inline-start: 0; }
+      .sidebar section { border-block-start: 1px solid var(--line); padding-block-start: 1.2rem; }
+    }
+
+    @media (max-width: 30rem) {
+      .masthead { flex-direction: column; align-items: start; gap: .6rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="resume">
+    <header class="masthead">
+      <h1>祝福</h1>
+      <p class="focus">AI 基础设施 · 异构计算与分布式测试</p>
+    </header>
+
+    <div class="layout">
+      <div class="primary">
+        <section aria-labelledby="experience">
+          <h2 id="experience">实习经历</h2>
+          <div class="entry-heading">
+            <h3>中国科学院软件研究所 · 智能软件研究中心</h3>
+            <p class="date"><time datetime="2026-05">2026.05</time> – <time datetime="2026-07">2026.07</time></p>
+          </div>
+          <p class="detail">Ascend &amp; MindSpore 开源社区开发实习生（远程）</p>
+        </section>
+
+        <section aria-labelledby="projects">
+          <h2 id="projects">开源项目</h2>
+          <article class="entry">
+            <h3>Torch-NPU 符号形状 API 一致性测试</h3>
+            <p>为 ShapeEnv 的 5 个方法补充单元测试，在昇腾 910B 上完成 CPU/NPU 兼容性验证。6 个测试 PR 合入 master 和 5 个维护分支，另提交 1 个文档 PR 更新 5 个版本的 native API 支持列表。</p>
+            <a class="project-link" href="https://gitcode.com/Ascend/pytorch/issues/1621">Torch-NPU 任务 <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="entry">
+            <h3>HyperParallel 并行配置与分布式测试</h3>
+            <p>编写 7 类 EP、TP、DP、CP 组合配置模板及参数校验。以无并行 MoE 为基准验证前向输出和反向梯度，在 2 卡昇腾环境完成 32 项测试，并编写 4/8 卡组合与 CP 通信用例。</p>
+            <a class="project-link" href="https://gitcode.com/mindspore/hyper-parallel/pull/1006">HyperParallel PR <span aria-hidden="true">↗</span></a>
+          </article>
+        </section>
+      </div>
+
+      <div class="sidebar">
+        <section aria-labelledby="education">
+          <h2 id="education">教育背景</h2>
+          <h3>中国海洋大学</h3>
+          <p>勘查技术与工程 · 本科</p>
+          <div class="date"><time datetime="2024-08">2024.08</time> 至今</div>
+        </section>
+
+        <section aria-labelledby="honors">
+          <h2 id="honors">竞赛奖项 · 2026</h2>
+          <ul class="awards">
+            <li><span>ICPC 山东省赛</span><strong>银奖</strong></li>
+            <li><span>CCF 算法精英大赛全国总决赛（大学组）</span><strong>二等奖</strong></li>
+            <li><span>蓝桥杯 C/C++ 程序设计大学 A 组山东赛区</span><strong>一等奖</strong></li>
+            <li><span>团体程序设计天梯赛全国总决赛</span><strong>个人三等奖</strong></li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="skills">
+          <h2 id="skills">专业技能</h2>
+          <dl class="skills">
+            <div><dt>语言与工具</dt><dd>C/C++、Python、Shell、Linux、Git</dd></div>
+            <div><dt>框架与平台</dt><dd>PyTorch、Torch-NPU、HyperParallel</dd></div>
+          </dl>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
