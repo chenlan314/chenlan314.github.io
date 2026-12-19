@@ -65,7 +65,6 @@ summary:hover { text-decoration: underline; text-underline-offset: .22em; }
 .credential + .credential { margin-block-start: .8rem; }
 .date { color: var(--muted); font: .77rem/1.5 var(--mono); }
 .credential .date { margin-block-end: .14rem; }
-h2 .date { margin-inline-start: .35rem; }
 .awards { display: grid; gap: .32rem; list-style: none; padding: 0; }
 .awards li { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem; font-size: .875rem; line-height: 1.55; }
 .awards strong { flex-shrink: 0; color: var(--accent); font-size: .82rem; }
