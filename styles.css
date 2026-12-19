@@ -11,17 +11,12 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
 body, h1, h2, h3, p, ul { margin: 0; }
 a { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 
 .wrap { width: min(56rem, 100% - 3rem); margin-inline: auto; }
 .site-header {
-  display: flex;
-  align-items: end;
-  justify-content: space-between;
-  gap: .8rem 1.5rem;
   padding-block: clamp(2rem, 6vw, 3.75rem) 1.3rem;
   border-bottom: 2px solid var(--accent);
 }
@@ -33,15 +28,13 @@ h1 {
   letter-spacing: .04em;
 }
 
-.focus { margin-block-start: .45rem; color: var(--muted); font-size: .92rem; line-height: 1.55; }
-.site-header nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
-.site-header nav a { padding-block: .2rem; font-size: .875rem; text-decoration: none; }
-.site-header nav a:hover { text-decoration: underline; text-underline-offset: .25em; }
-
 main { padding-block-end: 1.5rem; }
 .section { padding-block: 1.25rem; }
-h2 { margin-block-end: .78rem; font-size: 1.05rem; line-height: 1.5; scroll-margin-top: 1rem; }
+h2 { margin-block-end: .78rem; font-size: 1.05rem; line-height: 1.5; }
 h3 { font-size: .99rem; line-height: 1.55; overflow-wrap: anywhere; }
+.section-heading { display: flex; flex-wrap: wrap; align-items: baseline; gap: .22rem .75rem; margin-block-end: .78rem; }
+.section-heading h2 { margin: 0; }
+.project-focus { color: var(--muted); font-size: .82rem; line-height: 1.55; }
 .project-grid, .profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .85rem 1rem; }
 
 .project {
@@ -83,13 +76,11 @@ h2 .date { margin-inline-start: .35rem; }
 
 @media (max-width: 39rem) {
   .wrap { width: calc(100% - 2rem); }
-  .site-header { align-items: start; flex-direction: column; }
   .project-grid { grid-template-columns: 1fr; }
   .profile-grid { display: block; }
   .profile-grid .section + .section { border-block-start: 1px solid var(--rule); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
   .project, .project-link span { transition: none; }
 }
