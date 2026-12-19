@@ -12,8 +12,18 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 body, h1, h2, h3, p, ul { margin: 0; }
+body { isolation: isolate; }
 a { color: var(--accent); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+.background-particles {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
 
 .wrap { width: min(56rem, 100% - 3rem); margin-inline: auto; }
 .site-header {
