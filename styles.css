@@ -72,7 +72,7 @@ summary:hover { text-decoration: underline; text-underline-offset: .22em; }
 .project-link:hover span { transform: translate(2px, -1px); }
 
 .profile-grid { gap: 1.6rem; border-block-start: 1px solid var(--rule); }
-.credential + .credential { margin-block-start: .8rem; }
+.profile-history > .section + .section { padding-block-start: 0; }
 .date { color: var(--muted); font: .77rem/1.5 var(--mono); }
 .credential .date { margin-block-end: .14rem; }
 .awards { display: grid; gap: .32rem; list-style: none; padding: 0; }
@@ -87,7 +87,8 @@ summary:hover { text-decoration: underline; text-underline-offset: .22em; }
   .wrap { width: calc(100% - 2rem); }
   .project-grid { grid-template-columns: 1fr; }
   .profile-grid { display: block; }
-  .profile-grid .section + .section { border-block-start: 1px solid var(--rule); }
+  .profile-grid > .section, .profile-history > .section + .section { border-block-start: 1px solid var(--rule); }
+  .profile-history > .section + .section { padding-block-start: 1.25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
